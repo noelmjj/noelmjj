@@ -14,5 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I'm Noel, a computer science student at the Unversity of Toronto.
+My name is Noel, a computer science student at the Unversity of Toronto. 
+Currently. I'm interested in data science and machine learning.
+
 
