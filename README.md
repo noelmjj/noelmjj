@@ -16,6 +16,6 @@ Here are some ideas to get you started:
 -->
 My name is Noel, I am a CS and Stats undergrad at the Unversity of Toronto. Interested in data science and machine learning.
 
-I'm currently working on projects with data.
+I'm currently working on projects with data, building models to make predictions.
 
 
