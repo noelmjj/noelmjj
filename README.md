@@ -14,7 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-My name is Noel, I am a CS and Stats undergrad at the Unversity of Toronto. 
-Currently interested in data science and machine learning.
+My name is Noel, I am a CS and Stats undergrad at the Unversity of Toronto. Interested in data science and machine learning.
+
+I'm currently working on projects with data.
 
 
