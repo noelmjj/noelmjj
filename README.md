@@ -16,4 +16,4 @@ Here are some ideas to get you started:
 -->
 I'm Noel, a Computer Science and Statistics undergraduate at the University of Toronto.
 
-I'm interested in data science, machine learning, and statistical modelling, particularly in using data to uncover patterns and make predictions to solve problems.
+I'm interested in data science, machine learning, and statistical modelling, particularly in using data to uncover patterns and make predictions.
